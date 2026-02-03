@@ -1,3 +1,2 @@
 Hello World!!
-take
-give
+submit data to the DB
